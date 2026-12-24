@@ -1,5 +1,5 @@
 Domain name: NMG.com
-OUs Created: Finance-USers, HR-Users, IT-Users, Operations-Users
+OUs Created: Finance-Users, HR-Users, IT-Users, Operations-Users
 Purpose of each OS:
 Finance- This department represents auditors, anyone with payroll.
 HR- Represents employees and operations staff.
